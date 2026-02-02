@@ -1,0 +1,5 @@
+{
+  "name": "CS402 Exam Helper",
+  "description": "An AI-powered academic assistant for Theory of Automata (CS402). Upload handouts to generate interactive MCQs, simplified short questions, and structured long answers.",
+  "requestFramePermissions": []
+}
